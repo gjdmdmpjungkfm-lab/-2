@@ -1,22 +1,14 @@
-# IRON FRONTIER
-A small original 2D factory-defense prototype made with LÖVE (Love2D).
+# Darkstone Vortex — UI Prototype
 
-## Run
-Install LÖVE 11.4 or newer, then open this folder with LÖVE:
-`love .`
+A landscape-first interactive UI concept for the Android shell. This is **not an emulator**: no Windows execution, Wine/Box64 integration, real container creation, driver installation, or device configuration.
 
-## Mobile
-The prototype supports touch input. Tap a build button along the bottom, then tap an empty tile. It can be packaged for Android with the LÖVE Android workflow.
+## Screens
+Dashboard · Containers · Game Library · Graphics & Drivers · Input & Controls · Settings · About.
 
-## Controls
-- Touch: choose a building at the bottom, then tap the map to place it.
-- Desktop: 1 = miner, 2 = conveyor, 3 = turret, 4 = wall; left mouse to place.
+## Try it
+Open `index.html` in a modern browser. GitHub Pages can host this static prototype.
 
-## Current prototype
-- Resource deposits and miners that generate iron
-- Conveyor visuals
-- Turrets that automatically attack nearby enemies
-- Core health and enemy waves
-- Original placeholder graphics drawn in Lua; no external assets required yet
+Touch-layout editor supports dragging controls, adding a demo button, undo, reset draft, cancel, and save. Container wizard and settings are simulated.
 
-This is an original project inspired by factory-building and tower-defense mechanics. It does not include Mindustry code or artwork.
+## Archived previous contents
+The original repository files are preserved under `archive/iron-frontier/` and on branch `archive/iron-frontier-before-vortex-ui`.
