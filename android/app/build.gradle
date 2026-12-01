@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.darkstone.vortex.test'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.darkstone.vortex.test'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '0.1.0-test'
+    }
+}
